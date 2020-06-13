@@ -1,4 +1,4 @@
-# rxjava
+# rxjava2
 
 ## Rx介绍
 
